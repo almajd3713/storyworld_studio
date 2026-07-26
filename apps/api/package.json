@@ -1,0 +1,47 @@
+{
+  "name": "@storyworld/api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm build && concurrently -k \"tsc -p tsconfig.build.json --watch --preserveWatchOutput\" \"node --watch dist/main.js\"",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/main.js",
+    "generate:openapi": "pnpm build && node dist/generate-openapi.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.5",
+    "@nestjs/core": "^11.1.5",
+    "@nestjs/platform-express": "^11.1.5",
+    "@nestjs/serve-static": "^5.0.3",
+    "@nestjs/swagger": "^11.2.0",
+    "archiver": "^7.0.1",
+    "better-sqlite3": "^12.2.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
+    "env-paths": "^3.0.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "kysely": "^0.28.5",
+    "multer": "^2.0.2",
+    "nestjs-pino": "^4.4.0",
+    "pino": "^9.7.0",
+    "proper-lockfile": "^4.1.2",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "uuid": "^11.1.0",
+    "yauzl": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/archiver": "^6.0.3",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.3",
+    "@types/multer": "^1.4.13",
+    "@types/proper-lockfile": "^4.1.4",
+    "@types/supertest": "^6.0.3",
+    "@types/yauzl": "^2.10.3",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.3"
+  }
+}

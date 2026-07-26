@@ -1,0 +1,28 @@
+{
+  "project": "Storyworld Studio",
+  "working_title": true,
+  "documentation_version": "0.2.0",
+  "entrypoints": {
+    "human": "README.md",
+    "agent": "AGENTS.md",
+    "roadmap": "docs/ROADMAP.md"
+  },
+  "non_negotiables": [
+    "no generative AI features",
+    "local-first core",
+    "internet-independent local deployment",
+    "portable exports",
+    "single source of truth",
+    "progressive complexity",
+    "deterministic continuity checks"
+  ],
+  "stages": [
+    "docs/stages/stage-0-foundations.md",
+    "docs/stages/stage-1-writing-core.md",
+    "docs/stages/stage-2-world-model.md",
+    "docs/stages/stage-3-connected-views.md",
+    "docs/stages/stage-4-canon-continuity.md",
+    "docs/stages/stage-5-series-branches.md",
+    "docs/stages/stage-6-collaboration-publishing.md"
+  ]
+}
